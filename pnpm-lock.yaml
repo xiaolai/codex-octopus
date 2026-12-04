@@ -12,8 +12,8 @@ importers:
         specifier: ^1.29.0
         version: 1.29.0(zod@4.3.6)
       '@openai/codex-sdk':
-        specifier: ^0.173.0
-        version: 0.173.0
+        specifier: ^0.174.0
+        version: 0.174.0
       zod:
         specifier: ^4.3.6
         version: 4.3.6
@@ -95,47 +95,47 @@ packages:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
 
-  '@openai/codex-sdk@0.173.0':
-    resolution: {integrity: sha512-bHEbEW1GT0smFeJVzvNQk2ViP2JPI/vkiyVOx4sQ1jnsDDUSEVaQjeH292VQnslI+crMuwm+/7a++qeF0yEpMg==}
+  '@openai/codex-sdk@0.174.0':
+    resolution: {integrity: sha512-0gpzKieyTn34ayAN11OEiOSfgS5lFX9RTichBgxLCvEdw16m0X4X4yaMTrTi5I+/lhPIRDcCMpsvloQZbjLVAQ==}
     engines: {node: '>=18'}
 
-  '@openai/codex@0.173.0':
-    resolution: {integrity: sha512-DmeLXq5gNEktKqi4k3/VolB8oS5g36gtGbd5Oovuwj7wk5pRbtRb90KOvtUz4+2nZPh2GKC0apNxkVyYz/OD1A==}
+  '@openai/codex@0.174.0':
+    resolution: {integrity: sha512-lPOTUPn9688OtXstkfYbllzTrvOjdQQO5n6Z9k6+H6R4G8Yn6ZIJULBlDoDCEmZkQkRhJB0eohT2i7PjjYjxTQ==}
     engines: {node: '>=16'}
     hasBin: true
 
-  '@openai/codex@0.173.0-darwin-arm64':
-    resolution: {integrity: sha512-9Xiqrm1bVDOBQUfJudKTVQZDVZeCtiDUuShI0donyHGffi6aGMZZsf/FnSkvLyg6sL5SoVCBXpQ4dKremESHPw==}
+  '@openai/codex@0.174.0-darwin-arm64':
+    resolution: {integrity: sha512-ie0JZzv1LN9jfbD8qNHYFSFNKdcaupfzHyxlXEyIpmyImAOq3Hf5Gj0FvQybgPIj7whAbypDM7Ym8ykf2AVANA==}
     engines: {node: '>=16'}
     cpu: [arm64]
     os: [darwin]
 
-  '@openai/codex@0.173.0-darwin-x64':
-    resolution: {integrity: sha512-P1FTVNIIQKrl5scKxTnpuUIrZUoCnIV9LdoL2I2vB83SUeebFATu/5M+BrZg8bnvR5IoXuu5KSv4kaDKUkgVXg==}
+  '@openai/codex@0.174.0-darwin-x64':
+    resolution: {integrity: sha512-1LyS4j3cZMJ3Hcad2z9nYWw+c/NXBQTlTfbKJJEXtK4scp3ukqBmo8Zy34GGNgm6k83HF9LYBmSxgt+nom6O5g==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [darwin]
 
-  '@openai/codex@0.173.0-linux-arm64':
-    resolution: {integrity: sha512-OBxW5N8u2/HvI7NPfcZbT7xivaOZhaM53CYtbzsK/V4iSAKd9YndG72gZNuP9hUFm9bDyj5Zk+uUALxaV/NB7g==}
+  '@openai/codex@0.174.0-linux-arm64':
+    resolution: {integrity: sha512-CtIXduWiXm0+Nx1W2KAb0dtgs7WFm5acm8Je/eVqLbVqLIqmRCGZh9kMlGo66Uq+55SudhPpwjSTIeFBe/cmzw==}
     engines: {node: '>=16'}
     cpu: [arm64]
     os: [linux]
 
-  '@openai/codex@0.173.0-linux-x64':
-    resolution: {integrity: sha512-1iXZmfXdp3fWRIAeqrExaXVubw695SpJS/HEMM7dfwTVkUdbGK1fVLkQIFT68HNwOAUkHZpvjEDargiRzNfBAg==}
+  '@openai/codex@0.174.0-linux-x64':
+    resolution: {integrity: sha512-QLkH+KleMFfkEZpVojdhbJkjSKpVi01CHu43KM8aeQ/prbp+6q1184cs061kFRdpSVI94xnKG85+iVfXAj0L8Q==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [linux]
 
-  '@openai/codex@0.173.0-win32-arm64':
-    resolution: {integrity: sha512-Q/em3nB73EnJJqu2ODtbOtP/D41SYa+H+0GCQt3N6GYN142yKcquyLvqgk4cHJCecZt7Xk14vdoCvJQkf0JRyw==}
+  '@openai/codex@0.174.0-win32-arm64':
+    resolution: {integrity: sha512-m5z48pFiVAJVyi2ThBVr8r//uzGWCpa2zEFkFQH16Cw3dYhNySjQddfaVpp/3Qfslrc1o+52eSiN/eLppsVjEw==}
     engines: {node: '>=16'}
     cpu: [arm64]
     os: [win32]
 
-  '@openai/codex@0.173.0-win32-x64':
-    resolution: {integrity: sha512-17keDGye1/cshxAZrRfFaiJObm6WaEjzXw91Knp/l4G2RMQIsFSch35sG2Sz5YXFAkiFDV37KNrsU5rqkQ/w7g==}
+  '@openai/codex@0.174.0-win32-x64':
+    resolution: {integrity: sha512-mtEih+wFTZwiWqY+zpuf7PIknEDUUAob5s3Cr5uRu4YeNYUZr9kJrNEZGLmYLs23gUj4Xu4kja1MpKiEr7DlEQ==}
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
@@ -1018,35 +1018,35 @@ snapshots:
       '@tybys/wasm-util': 0.10.1
     optional: true
 
-  '@openai/codex-sdk@0.173.0':
+  '@openai/codex-sdk@0.174.0':
     dependencies:
-      '@openai/codex': 0.173.0
+      '@openai/codex': 0.174.0
 
-  '@openai/codex@0.173.0':
+  '@openai/codex@0.174.0':
     optionalDependencies:
-      '@openai/codex-darwin-arm64': '@openai/codex@0.173.0-darwin-arm64'
-      '@openai/codex-darwin-x64': '@openai/codex@0.173.0-darwin-x64'
-      '@openai/codex-linux-arm64': '@openai/codex@0.173.0-linux-arm64'
-      '@openai/codex-linux-x64': '@openai/codex@0.173.0-linux-x64'
-      '@openai/codex-win32-arm64': '@openai/codex@0.173.0-win32-arm64'
-      '@openai/codex-win32-x64': '@openai/codex@0.173.0-win32-x64'
+      '@openai/codex-darwin-arm64': '@openai/codex@0.174.0-darwin-arm64'
+      '@openai/codex-darwin-x64': '@openai/codex@0.174.0-darwin-x64'
+      '@openai/codex-linux-arm64': '@openai/codex@0.174.0-linux-arm64'
+      '@openai/codex-linux-x64': '@openai/codex@0.174.0-linux-x64'
+      '@openai/codex-win32-arm64': '@openai/codex@0.174.0-win32-arm64'
+      '@openai/codex-win32-x64': '@openai/codex@0.174.0-win32-x64'
 
-  '@openai/codex@0.173.0-darwin-arm64':
+  '@openai/codex@0.174.0-darwin-arm64':
     optional: true
 
-  '@openai/codex@0.173.0-darwin-x64':
+  '@openai/codex@0.174.0-darwin-x64':
     optional: true
 
-  '@openai/codex@0.173.0-linux-arm64':
+  '@openai/codex@0.174.0-linux-arm64':
     optional: true
 
-  '@openai/codex@0.173.0-linux-x64':
+  '@openai/codex@0.174.0-linux-x64':
     optional: true
 
-  '@openai/codex@0.173.0-win32-arm64':
+  '@openai/codex@0.174.0-win32-arm64':
     optional: true
 
-  '@openai/codex@0.173.0-win32-x64':
+  '@openai/codex@0.174.0-win32-x64':
     optional: true
 
   '@oxc-project/types@0.122.0': {}
